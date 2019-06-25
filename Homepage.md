@@ -13,5 +13,5 @@ The repository can be cloned from:
 https://github.com/pochronjacob/townsend-project.git
 A local repository will be made at a given destination.
 
-Edits should be confined to the t&e_edit branch as pushes to the master branch will be ignored.
+Edits should be confined to the edit branch as pushes to the master branch will be ignored.
 
