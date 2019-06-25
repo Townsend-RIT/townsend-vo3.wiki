@@ -1,18 +1,17 @@
 https://www.tei-c.org/release/doc/tei-p5-doc/en/html/CO.html#COPU-2
 
 Treatment of punctuation
-“Missing” punctuation (the period)
-Hyphen: hyphenated across line break?
-Hyphen different from Dash -- encode how?
-Other?
+* “Missing” punctuation (the period)
+* Hyphen: hyphenated across line break?
+* Hyphen different from Dash -- encode how?
+* Other?
 
-Abbreviation (as appears in text) and Expansion (silently by encoder)? A/c?
-Should we look at <w> for when we want to do @rend stuff that doesn’t fit <hi>?
+Abbreviation (as appears in text) and Expansion (silently by encoder)? A/c? Should we look at <w> for when we want to do @rend stuff that doesn’t fit <hi>?
 
 Attribute: @rend(ition)
-Emphasis or technical (check other items and make decisions)
-Underline
-<hi rend="underline">Crypt</hi>
+* Emphasis or technical (check other items and make decisions)
+* Underline
+** <hi rend="underline">Crypt</hi>
 Double underline
 <hi rend="double_underline">10 vols</hi>
 Flourish
