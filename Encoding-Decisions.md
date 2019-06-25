@@ -9,3 +9,4 @@ Text within quotations (is it dialogue, a verse; we don't care, just mark it as 
 Don't mark quotations (") in the document, just mark it using @rend or @style, put in markup rather than in document  
 Such as ALLCAPS, mark it in TEI, not in text  
 Using @styles over @rend when possible for continuity over all documents, if any discrepancies then mark in project tab  
+Marking hyphens (using TEI markup or putting it in the document)
