@@ -1,0 +1,11 @@
+Date
+Time (don't need to use this tag)
+Names (reference the Normalization page)
+Regularization (can a common person still read it without a \<reg> tag?
+Quotations (marking)
+Verses
+Using /<ab> over /<p>
+Text within quotations (is it dialogue, a verse; we don't care, just mark it as quoted)
+Don't mark quotations (") in the document, just mark it using @rend or @style, put in markup rather than in document
+Such as ALLCAPS, mark it in TEI, not in text
+Using @styles over @rend when possible for continuity over all documents, if any discrepancies than mark in project tab
