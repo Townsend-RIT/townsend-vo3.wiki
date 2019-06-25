@@ -32,7 +32,7 @@ Abbreviation (as appears in text) and Expansion (silently by encoder)? A/c? Shou
 **Tag: <pb>**
 * n refers to file number
 * ??? refers to written number
-* <pb n=”49” />
+* \<pb n=”49” />
 * Sarah mentioned splitting up physical pagination numbers versus in-text pagination
     * Using <pb> versus <fw>
 
