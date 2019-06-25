@@ -13,24 +13,21 @@ Attribute: @rend(ition)
 * Underline
     * \<hi rend="underline">Crypt\</hi>
 * Double underline
-* <hi rend="double_underline">10 vols</hi>
+    * \<hi rend="double_underline">10 vols\</hi>
 * Flourish
-* <hi rend="flourish">L</hi>
+    * \<hi rend="flourish">L\</hi>
 * Strikethrough
-* <hi rend="strikethrough">7500</hi>
+    * \<hi rend="strikethrough">7500\</hi>
 * Large (large text) 
-* <hi rend=”large”>
+    * \<hi rend=”large”>
 * Centered text
-* <hi rend=”align(center)”>
+    * \<hi rend=”align(center)”>
 * Multiple attributes (separated by whitespace)
-* <hi rend=”align(center) strikethrough”></hi>
+    * \<hi rend=”align(center) strikethrough”>\</hi>
 * Pencil
-* <add rend="pencil">8000</add>
+    * \<add rend="pencil">8000\</add>
 * Quoted
-* <hi rend=”quoted”>
-* Vs <q> vs <quote> ?
-* Print (writing) ?
-* <hi rend=”print”>ABCDE</hi>
+    * \<hi rend=”quoted”>
 
 Tag: <pb>
 n refers to file number
