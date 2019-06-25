@@ -11,7 +11,7 @@ Abbreviation (as appears in text) and Expansion (silently by encoder)? A/c? Shou
 Attribute: @rend(ition)
 * Emphasis or technical (check other items and make decisions)
 * Underline
-* <hi rend="underline">Crypt</hi>
+- <hi rend="underline">Crypt</hi>
 * Double underline
 * <hi rend="double_underline">10 vols</hi>
 * Flourish
