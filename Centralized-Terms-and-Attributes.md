@@ -1,4 +1,6 @@
+**Resources**
 https://www.tei-c.org/release/doc/tei-p5-doc/en/html/CO.html#COPU-2
+https://www.tei-c.org/release/doc/tei-p5-doc/en/html/index.html
 
 **Treatment of Punctuation**
 * “Missing” punctuation (the period)
