@@ -36,26 +36,26 @@ Abbreviation (as appears in text) and Expansion (silently by encoder)? A/c? Shou
 * ??? refers to written number
 * \<pb n=”49” />
 * Sarah mentioned splitting up physical pagination numbers versus in-text pagination
-    * Using <pb> versus <fw>
+    * Using \<pb> versus \<fw>
 
 **Attribute: @type for <name>**
 * Person
-    * <name type=”pers”>Townsend</name>
+    * \<name type=”pers”>Townsend\</name>
 * Organization
-    * <name type=”org”></name>
+    * \<name type=”org”>\</name>
 
 **Tag: <choice>**
-<choice>
-	<abbr>A/C</abbr>
-	<expan>Accounting</expan>
-</choice>
+\<choice>
+	\<abbr>A/C\</abbr>
+	\<expan>Accounting\</expan>
+\</choice>
 
 For 19th Century English
-<choice>
-	<orig>untill</orig>
-	<reg>until</reg>
-</choice>
+\<choice>
+	\<orig>untill\</orig>
+	\<reg>until\</reg>
+\</choice>
 
 **Dittos**
-* First instance of word: <w xml:id=”d123”>Foolscap</w>
-* Repeated word (“): <w sameAs=”#d123”>”</w>
+* First instance of word: \<w xml:id=”d123”>Foolscap\</w>
+* Repeated word (“): \<w sameAs=”#d123”>”\</w>
