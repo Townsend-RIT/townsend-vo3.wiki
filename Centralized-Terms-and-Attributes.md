@@ -1,6 +1,6 @@
 https://www.tei-c.org/release/doc/tei-p5-doc/en/html/CO.html#COPU-2
 
-Treatment of punctuation
+**Treatment of Punctuation**
 * “Missing” punctuation (the period)
 * Hyphen: hyphenated across line break?
 * Hyphen different from Dash -- encode how?
