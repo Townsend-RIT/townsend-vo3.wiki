@@ -13,3 +13,4 @@ Marking hyphens (using TEI markup or putting it in the document)
 Shift in size shouldn't be invested in (?)  
 Should flourished lettering be marked as such?
 \<pb> marked physical page number, \<fw> marks the inked number on the page
+* \<fw> has @type pageNum
