@@ -1,6 +1,6 @@
 Date  
 Time (don't need to use this tag)  
-Names (reference the [[Link Text|nameofwikipage]] page)  
+Names (reference the [[Regularizing|Regularizing Terms and Attributes]] page)  
 Regularization (can a common person still read it without a \<reg> tag?  
 Quotations (marking)  
 Verses  
