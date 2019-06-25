@@ -8,7 +8,7 @@ Treatment of punctuation
 
 Abbreviation (as appears in text) and Expansion (silently by encoder)? A/c? Should we look at <w> for when we want to do @rend stuff that doesn’t fit <hi>?
 
-Attribute: @rend(ition)
+**Attribute: @rend(ition)**
 * Emphasis or technical (check other items and make decisions)
 * Underline
     * \<hi rend="underline">Crypt\</hi>
@@ -29,21 +29,20 @@ Attribute: @rend(ition)
 * Quoted
     * \<hi rend=”quoted”>
 
-Tag: <pb>
-n refers to file number
-??? refers to written number
-<pb n=”49” />
-Sarah mentioned splitting up physical pagination numbers versus in-text pagination
-Using <pb> versus <fw>
+**Tag: <pb>**
+* n refers to file number
+* ??? refers to written number
+* <pb n=”49” />
+* Sarah mentioned splitting up physical pagination numbers versus in-text pagination
+    * Using <pb> versus <fw>
 
-Attribute: @type for <name>
-Person
-<name type=”pers”>Townsend</name>
-Organization
-<name type=”org”></name>
+**Attribute: @type for <name>**
+* Person
+    * <name type=”pers”>Townsend</name>
+* Organization
+    * <name type=”org”></name>
 
-Tag: <choice>
-
+**Tag: <choice>**
 <choice>
 	<abbr>A/C</abbr>
 	<expan>Accounting</expan>
@@ -55,15 +54,6 @@ For 19th Century English
 	<reg>until</reg>
 </choice>
 
-Dittos
-	First instance of word: <w xml:id=”d123”>Foolscap</w>
-	Repeated word (“): <w sameAs=”#d123”>”</w>
-
-Lists?
-<list>
-<label>X</label><item>Item</item>
-</list>
-
-Tables?
-
-@reason -- for <unclear>?
+**Dittos**
+* First instance of word: <w xml:id=”d123”>Foolscap</w>
+* Repeated word (“): <w sameAs=”#d123”>”</w>
