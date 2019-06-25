@@ -12,3 +12,4 @@ Using @styles over @rend when possible for continuity over all documents, if any
 Marking hyphens (using TEI markup or putting it in the document)  
 Shift in size shouldn't be invested in (?)  
 Should flourished lettering be marked as such?
+\<pb> marked physical page number, \<fw> marks the inked number on the page
