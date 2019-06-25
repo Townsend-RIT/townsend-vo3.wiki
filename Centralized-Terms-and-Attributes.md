@@ -11,26 +11,26 @@ Abbreviation (as appears in text) and Expansion (silently by encoder)? A/c? Shou
 Attribute: @rend(ition)
 * Emphasis or technical (check other items and make decisions)
 * Underline
-** <hi rend="underline">Crypt</hi>
-Double underline
-<hi rend="double_underline">10 vols</hi>
-Flourish
-<hi rend="flourish">L</hi>
-Strikethrough
-<hi rend="strikethrough">7500</hi>
-Large (large text) 
-<hi rend=”large”>
-Centered text
-<hi rend=”align(center)”>
-Multiple attributes (separated by whitespace)
-<hi rend=”align(center) strikethrough”></hi>
-Pencil
-<add rend="pencil">8000</add>
-Quoted
-<hi rend=”quoted”>
-Vs <q> vs <quote> ?
-Print (writing) ?
-<hi rend=”print”>ABCDE</hi>
+* <hi rend="underline">Crypt</hi>
+* Double underline
+* <hi rend="double_underline">10 vols</hi>
+* Flourish
+* <hi rend="flourish">L</hi>
+* Strikethrough
+* <hi rend="strikethrough">7500</hi>
+* Large (large text) 
+* <hi rend=”large”>
+* Centered text
+* <hi rend=”align(center)”>
+* Multiple attributes (separated by whitespace)
+* <hi rend=”align(center) strikethrough”></hi>
+* Pencil
+* <add rend="pencil">8000</add>
+* Quoted
+* <hi rend=”quoted”>
+* Vs <q> vs <quote> ?
+* Print (writing) ?
+* <hi rend=”print”>ABCDE</hi>
 
 Tag: <pb>
 n refers to file number
