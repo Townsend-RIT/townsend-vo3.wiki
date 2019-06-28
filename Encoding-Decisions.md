@@ -15,6 +15,7 @@
     * mark any discrepancies then mark in project tab
 * shifts in text size shouldn't be treated differently
 
+***
 
 **TO THINK ABOUT:**
 * Names (reference the [[Regularizing|Regularizing Terms and Attributes]] page)  
