@@ -16,9 +16,9 @@ Should flourished lettering be marked as such?
 * \<fw> has @type pageNum
 
 **DECISIONS TO MAKE: **
-* <pb> remain on the same level as <div>, not within
-    * <pb> = physical page number (Townsend’s number?)
-    * <fw> = defines a running header which can include the in-text page number
-        * <fw pageNum=”3/4”>¾</fw>
+* \<pb> remain on the same level as \<div>, not within
+    * \<pb> = physical page number (Townsend’s number?)
+    * \<fw> = defines a running header which can include the in-text page number
+        * \<fw pageNum=”3/4”>¾\</fw>
 
 
