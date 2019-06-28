@@ -84,7 +84,7 @@
 
 079. this is actually the backside of the pasted in invoice from the pervious page. three sections of notes dealing with the complaint including why russia is weaker(?) and what it should be used for because of this. 
 
-080. hidden text behind the previously thought pasted in complaint. several different sections of text easily broken int <ab> or <p>. (intruction) for working with russia bands, and dealing with warped parchment, with copyright template. 
+080. hidden text behind the previously thought pasted in complaint. several different sections of text easily broken int \<ab> or \<p>. (intruction) for working with russia bands, and dealing with warped parchment, with copyright template. 
 
 081. large and spread out list with header 'Note Paper for SS'. stretched across the whole page and semantically each item is related to the next and previous, includes measurements and descriptions. bottom of list/table is a note related to the items above. 
 
