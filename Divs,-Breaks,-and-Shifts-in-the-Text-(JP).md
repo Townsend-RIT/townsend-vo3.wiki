@@ -1,4 +1,4 @@
-037. no semantic difference but a physical break between the two sections. would classify as <p> for both, but can still fit within \<ab>
+037. no semantic difference but a physical break between the two sections. would classify as \<p> for both, but can still fit within \<ab>
 
 038. no semantic break between the different sections but several physical breaks so occur. each section does constitute an \<ab> and can be properly styled using either the @style or @rend. Haven't yet figured out how to deal with bible verses. section (1) is top of page to date. (2) is a sub-set (3) which is indented. (4) is the flourishy part that is the footer. 
 
