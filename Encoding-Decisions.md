@@ -15,10 +15,17 @@ Should flourished lettering be marked as such?
 \<pb> marked physical page number, \<fw> marks the inked number on the page
 * \<fw> has @type pageNum
 
-**DECISIONS TO MAKE: **
+**DECISIONS:**
 * \<pb> remain on the same level as \<div>, not within
     * \<pb> = physical page number (Townsend’s number?)
     * \<fw> = defines a running header which can include the in-text page number
-        * \<fw pageNum=”3/4”>¾\</fw>
+        * \<fw pageNum="3/4">¾\</fw>
+* use \<ab> over \<p> as it's more flexible and contains less baggage
+* \<pb> should be on same level as <div> for now
+    * discussion to come about this
+* verses should be marked as \<ab type="scripture">XXX\</ab>
+* drawings on the page should be marked as \<figure> with a \<figDesc>
+* tables used as examples should be marked with @type [example]
+
 
 
