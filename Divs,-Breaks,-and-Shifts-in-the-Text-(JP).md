@@ -1,12 +1,12 @@
-037. no semantic difference but a physical break between the two sections. would classify as <p> for both, but can still fit within <ab>
+037. no semantic difference but a physical break between the two sections. would classify as <p> for both, but can still fit within \<ab>
 
-038. no semantic break between the different sections but several physical breaks so occur. each section does constitute an <ab> and can be properly styled using either the @style or @rend. Haven't yet figured out how to deal with bible verses. section (1) is top of page to date. (2) is a sub-set (3) which is indented. (4) is the flourishy part that is the footer. 
+038. no semantic break between the different sections but several physical breaks so occur. each section does constitute an \<ab> and can be properly styled using either the @style or @rend. Haven't yet figured out how to deal with bible verses. section (1) is top of page to date. (2) is a sub-set (3) which is indented. (4) is the flourishy part that is the footer. 
 
 039.  this entire page is semantically the same (imperative). a few notes dotted around the side but no full horizontal breaks. the table sits under the same div type
 
-040. break section with [Saturday. all of div type (imperative), no shift between the sections. the figure at the foot of the page has it's own physical sections but no semantic section. 
+040. break section with [Saturday] all of div type (imperative), no shift between the sections. the figure at the foot of the page has it's own physical sections but no semantic section. 
 
-041. multiple physical sections can be made but there exists a sementic difference. the upper part of the page deals with how the 'Day Book' is structured and written in but the section after [Thomas Firth and Sons] deals with how the book is created (with what materials). a personal note from Townsend also has a shift in semantic (insight)
+041. multiple physical sections can be made but there exists a semantic difference. the upper part of the page deals with how the 'Day Book' is structured and written in but the section after [Thomas Firth and Sons] deals with how the book is created (with what materials). a personal note from Townsend also has a shift in semantic (insight)
 
 042. semantic break with a physical break at the top of the page. upper part dealing with (aphorism) and the part after dealing with (imperative). 
 
@@ -16,7 +16,7 @@
 
 045. physical break between the upper artsy half and the text-based lower half. the first half is greatly scattered but can be at best all shoved into the (imperative) div as it deals with how a book should be structured. the second half is also (imperative) as it deals with how a book should be numbered, styled, and priced. 
 
-046. despite the layout and physical breaks between sections, there doesn;t exist a semantic break between the list, text, second list. 
+046. despite the layout and physical breaks between sections, there doesn't exist a semantic break between the list, text, second list. 
 
 047. physical break between list and text but still semantically the same (imperative), dealing with the different types of solicitor patterns and later, instructions for business management. 
 
@@ -64,13 +64,13 @@
 
 069. two distinct sections with a physical divide between them. both sections deal with (instructions)
 
-070. continued over from last page. physical separations are limited and subtle, still existant. all sections deal with (instruction)
+070. continued over from last page. physical separations are limited and subtle, still existent. all sections deal with (instruction)
 
 071. section (1) describes the quality and type of paste used. not sure if it falls within (imperative) or (instruction). lettering section is a glossary term(?) and can be successfully differentiated from the section above. another (imperative) section exists at the bottom, also distinct. 
 
-072. several <ab> or <p> sections all distinct from each other. (instruction) section (1). section (2) is an answer to a complaint and should(?) have its own section. edits to this book are mentioned in following sections and should(?) have a new section devoted to these types. 
+072. several \<ab> or \<p> sections all distinct from each other. (instruction) section (1). section (2) is an answer to a complaint and should(?) have its own section. edits to this book are mentioned in following sections and should(?) have a new section devoted to these types. 
 
-073. distinct separations between sections. top section deals with steel backs for ledgers (instruction). next section is separate and followed by three more separate <ab> or <p>. account of how double under bands are stronger than single bands. not an (instruction) but also not really an (imperative), more like (advice)
+073. distinct separations between sections. top section deals with steel backs for ledgers (instruction). next section is separate and followed by three more separate \<ab> or \<p>. account of how double under bands are stronger than single bands. not an (instruction) but also not really an (imperative), more like (advice)
 
 074. section (1) details checking for imperfections. next sections is a cross-section to how a book is bound with marked stacks of which go where next to what. section directly after deals with (advice) from Townsend to check the books and inspect them. 
 
@@ -92,7 +92,7 @@
 
 083. continuation of the 'Best Bankers Way' with sections detailing taping and sewing depending on material(?) or pattern(?) used. section describing the material used for sewing can be described as an (instruction). next section deals with rough calf linings. 
 
-084. continuation of the 'Best Bankers Way' with (instruction) of types of bands and how to apply them aling with what 'Pass Books' are and how they should look. all sections can be physically differentiated but are semantically similar. 
+084. continuation of the 'Best Bankers Way' with (instruction) of types of bands and how to apply them along with what 'Pass Books' are and how they should look. all sections can be physically differentiated but are semantically similar. 
 
 085. large page length text section with a header 'The adverse balance' detailing business balance between work ethic and need for oversight from management. small and tight knit note section tucked away in the foot can be distinguished. (imperative) on how to manage a business. 
 
