@@ -15,15 +15,10 @@ Should flourished lettering be marked as such?
 \<pb> marked physical page number, \<fw> marks the inked number on the page
 * \<fw> has @type pageNum
 
-DECISIONS TO MAKE: 
-Naming of div (pg. 37 +)
-How are we handling nesting of <div> and <pb> -- order? 
-How are we indicating page number - image number and Townsend pgs? 
-Include file name in header (image number) - can be stripped out later if too cumbersome
-<pb> = physical page number (Townsend’s number?)
-Do we care about these? - Do page beginnings matter? - for online display?
-Where do we put this tag? 
-<fw> = defines a running header which can include the in-text page number
-<fw pageNum=”3/4”>¾</fw>
+**DECISIONS TO MAKE: **
+* <pb> remain on the same level as <div>, not within
+    * <pb> = physical page number (Townsend’s number?)
+    * <fw> = defines a running header which can include the in-text page number
+        * <fw pageNum=”3/4”>¾</fw>
 
 
