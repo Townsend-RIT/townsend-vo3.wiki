@@ -6,7 +6,7 @@
 * use \<ab> over \<p> as it's more flexible and contains less baggage
 * \<pb> should be on same level as <div> for now
     * discussion to come about this
-* verses should be marked as \<ab type="scripture">XXX\</ab>
+* bible verses should be marked with \<bibl>
 * drawings on the page should be marked as \<figure> with a \<figDesc>
 * tables used as examples should be marked with @type [example]
 * don't mark quotations (") in the document, just mark it using @rend or @style, put in markup rather than in document  
