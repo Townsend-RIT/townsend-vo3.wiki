@@ -14,7 +14,10 @@
 * use @styles over @rend when possible for continuity over all documents and compatibility with CSS
     * mark any discrepancies then mark in project tab
 * shifts in text size shouldn't be treated differently
-* dates should be marked
+* dates should be marked as \<date>
+* figures encode figures, illustrations, or other graphics that have some representational content
+    * should always contain a \<figDesc> providing a brief prose description of the figure
+    * \<ab> should be used for a caption with that @type
 
 ***
 
