@@ -4,7 +4,7 @@
     * \<fw> = defines a running header which can include the in-text page number
         * \<fw pageNum="3/4">¾\</fw>
 * use \<ab> over \<p> as it's more flexible and contains less baggage
-* \<pb> should be on same level as <div> for now
+* \<pb> should be on same level as \<div> for now
     * discussion to come about this
 * bible verses should be marked with \<bibl>
 * drawings on the page should be marked as \<figure> with a \<figDesc>
