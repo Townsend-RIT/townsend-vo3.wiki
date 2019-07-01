@@ -15,6 +15,7 @@
     * mark any discrepancies then mark in project tab
 * shifts in text size shouldn't be treated differently
 * dates should be marked as \<date>
+    * placement in the text should be marked with @place
 * figures encode figures, illustrations, or other graphics that have some representational content
     * should always contain a \<figDesc> providing a brief prose description of the figure
     * \<ab> should be used for a caption with that @type
