@@ -14,6 +14,7 @@
 * use @styles over @rend when possible for continuity over all documents and compatibility with CSS
     * mark any discrepancies then mark in project tab
 * shifts in text size shouldn't be treated differently
+* dates should be marked
 
 ***
 
