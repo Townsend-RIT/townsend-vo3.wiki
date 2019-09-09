@@ -1,0 +1,65 @@
+**IED Module 16**
+
+**Linking, Segmentation, and Alignment**
+
+The most common use of linking will be used with the ditto (") mark which can be found here 
+
+The <link> element is used to create an association between two or more elements using the @target attribute to reference @xml:id. The <link> element is an expansion upon the <ptr> element. We have yet to encounter any need for this element, but it can come in handy for recursively pointing <ptr> elements that can be simplified into one. 
+
+The <anchor> element is an empty tag and can be used to create an arbitrary point in the document that can be referenced to. It must have its own @xml:id to function properly. They can also be used to link between Latin and English texts using the @corresp attribute to link between xml:ids. 
+
+**Ditto**
+
+Ditto marks (“) will be transcribed as the word “ditto” for proper syntax. In order to link the dittoed item to the content being referenced, we will use a <seg> tag pointing to an @xml:id, as shown in the example below. The @xml:id MUST be created before the <seg> can target it. 
+
+When working with ditto or implicit ditto marks, the xml:id will take the format of ####_item where the #### represents the three digit page identifier and the item is a suitable lowercase identifier. If the identifier is multiword, only the first word is lowercase with sequential words starting with an uppercase with no spacing between them.
+
+From 0138:
+What the ditto mark references:
+<cell xml:id="0138_fcap">Fcap</cell>
+Ditto mark:
+<cell><seg sameAs="#0138_fcap">ditto</seg></cell>
+Multi-word
+<cell xml:id="0138_laPost">La Post</cell>
+
+
+**Terms**
+
+3.3.4 A <term> contains a single-word, multi-word, or symbolic designation which is regarded as a technical term. This element is used with words or phrases identified as terminological in nature. See the glossary for a list of terms and @type attributes.
+
+Example:
+<term type="bookbinding">boards</term>
+
+External Glossary/Termonology
+<ref> in glossaries; 
+<term> has @target
+
+**Local Glossary Implementation**
+
+This code below is placed in the header of the TEI document
+
+<listPrefixDef>
+
+<prefixDef ident="gloss" matchPattern="([a-z]+)" replacementPattern="glossary.xml#$1">
+
+<p>
+Private URIs using the <code>gloss</code> prefix are pointers to <gloss> elements in the glossary.xml file.
+For example, <code>gloss:catgut</code> 
+dereferences to <code>glossary.xml#catgut</code>.
+</p>
+
+</prefixDef>
+
+</listPrefixDef>
+ 
+In practice:
+<term ref="gloss:catgut">Catgut</name>
+Points to the local document glossary.xml#catgut, which locates the xml:id associated with it:
+<gloss xml:id="catgut">
+Type of cord made using animal intestines and were used to make fastenings and endbands
+</gloss>
+
+As opposed to the internal version:
+<term ref="#catgut">Catgut</name>
+Points to the same xml:id but in the internal version
+
