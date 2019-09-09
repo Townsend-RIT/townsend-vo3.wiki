@@ -1,0 +1,10 @@
+**Graphs, Networks, and Trees**
+
+* Graphs: consist of points (nodes or vertices) and connections between them (arcs or edges)
+     ** Networks and trees fall into types of graphs 
+* Charts: typically plot data in two or more dimensions
+     ** Are addressed in Module 14 (Tables, Formulae, Graphics and Notated Music)
+
+Use this module to describe set types of visuals in text form -- <graph>, <node>, <arc> 
+
+Provides highly specific encoding for different types of graphic visuals -- provide details for nodes, direction of arcs, possible pathways through trees, family trees, etc. This module probably not necessary for our manuscript since the drawings present in the manuscript do not fall into the ‘graph, network, or tree’ category. 
