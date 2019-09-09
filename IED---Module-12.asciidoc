@@ -1,0 +1,12 @@
+**Critical Apparatus**
+
+Module used primarily to record variations in versions of texts -- different editions, etc. 
+In published works, the apparatus often appears as notes at the bottom of the page 
+
+<app> = apparatus
+
+<wit> = witness (to different readings)?
+
+<lem> = lemma, or base text, of textual variation 
+
+**Conclusion**: don’t need to use any of this module 
