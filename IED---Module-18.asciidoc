@@ -1,0 +1,15 @@
+**Feature Structures**
+
+“A _feature structure_ is a general purpose data structure which identifies and groups together individual features, each of which associates a name with one or more values. Because of the generality of feature structures, they can be used to represent many different kinds of information, but they are of particular usefulness in the representation of linguistic analyses, especially where such analyses are partial, or _underspecified_. Feature structures represent the interrelations among various pieces of information, and their instantiation in markup provides a _metalanguage _for the generic representation of analyses and interpretations. Moreover, this instantiation allows feature values to be of specific types, and for restrictions to be placed on the values for particular features, by means of _feature system declarations_.”
+
+<f> = feature (has required @name and associated value)
+
+<fs> = feature structure (can have @type) - structure of feature-value pairs 
+
+Many elements in this module need to be filled out with binary or symbolic answers. Symbolic = more than two answers (case=“accusative” or case=“genitive”)
+
+Numeric and analytic elements used to define specific features within a document -- apply official terms to structures humans could pick up on by reading, create structural logic to validate content types - if/then, cases of language use (genitive, dative, etc.). 
+
+**Do not need to use this module.** 
+
+
