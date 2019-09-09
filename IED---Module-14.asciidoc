@@ -1,0 +1,80 @@
+**IED Module 14 **
+**Tables, Formulæ, Graphics and Notated Music**
+
+**Table**
+
+Tables, recognized as text broken into different columns, will be encoded as <table> with an optional heading <head> and a series of rows <row>. The <table> element can contain a @rend attribute for stylizing purposes and the attributes @rows and @cols will be used to indicate the size of a table. 
+
+<table rend="boxed" rows="2" cols="2">
+
+A table is any number of rows containing any number of columns where the row elements contain cell elements to denote columns. Cells and rows have a default role as data but can be overwritten with the attribute @role to convey the semantics, nature, or significance of the information, the most common one being label. Other roles can be defined by the encoder, but we choose not to at this moment. 
+
+From 041:
+<row role="label">
+	<cell role="label">Cash</cell>
+	<cell role="label">Abatements</cell>
+	<cell role="label">Not Paid </cell>
+</row>
+
+Tables can also include elements such as <cb> and <lb> which allow breaks to be signalled inside tables when working with a table where cells span multiple rows. 
+
+For text included as part of the table but not included as part of the tabular layout, the <trailer> tag will be used (still within the encapsulating <table> elements).
+
+For tables that have headers spanning across multiple columns, the individual parts of the titles are placed within cells with a corresponding column span. This preserves the original head. However, in order to make the head/title of the table searchable later, an invisible head tag is inserted using CSS.
+
+From 0138:
+<head style="visibility: hidden;">
+Sizes of books including boards and round of book
+</head>
+	
+<row role="label">
+	<cell cols="2">Sizes of books</cell>
+	<cell cols="2">Including boards and round of book</cell>
+</row>
+
+
+**Formula**
+
+The <formula> element is used to contain a mathematical or another type of formula. The use of TeX notation with the <formula> element requires an addition to the TEI metadata. This element is only used when no other keyboard characters can be used to properly note the characters used in the document. For example:
+
+
+
+This one instance of a formula contains an addition (+) and multiplication sign (×) which are both alt-code characters, but the presence of a fraction makes it difficult to encode. The TeX notation allows us to remedy both the problem of remembering alt-codes and dealing with fractions. The above example would be encoded as:
+
+<formula notation="TeX">						
+	$8 \times 7 (1 \over 4) = 58$			
+</formula>
+
+NOTE: The $ symbol is used to denote the display of the notation. Each individual formula should be wrapped between them. 
+
+The most common operators will be:
+	The multiplication sign (×): \times
+	The division sign (÷): \div
+	The fraction: \over
+
+	A full list of TeX symbols can be found at:
+	https://www.math.brown.edu/~jhs/ReferenceCards/TeXRefCard.v1.5.pdf
+
+**Due to lack of proper metadata information in the TEI P5 discerning how to set up TeX notation, the backup plan is to return to alt-codes and the <num> element. The proper ASCII characters exist to encode this example as:** 
+
+
+
+<cell role=”data”>
+	8 × 7 <num type=”fraction” value=”.25”>¼</num> = 58
+</cell>
+
+The most common alt-codes for encoding formulas without the use the <formula> element are:
+	The multiplication sign: ALT-0215
+	The division sign: ALT-0247
+
+Fractions are to the handled using the <num> element along with the attributes @type and @value. 
+
+**Graphic Images**
+
+The following elements are used to indicate the presence of graphic images within a document:
+
+<figure> groups elements representing or containing graphic information such as an illustration, formula, or figure. It is used to contain images, captions, and textual descriptions of the pictures. It can contain <p>, <ab>, and <head> elements. 
+<graphic> indicates the location of a graphic or illustration or providing an image of it through a URL. 
+<figDesc> (description of figure) contains a brief prose description of the appearance or content of a graphic figure, for use when documenting an image without displaying it.
+
+
