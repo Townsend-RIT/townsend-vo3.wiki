@@ -1,0 +1,14 @@
+**IED Module 11** --
+**Representation of Primary Sources**
+
+**Hand**
+While we can reasonably determine, by the apparent change of pen and ink and the slight difference in handwriting, that more than one author contributed to the text, we cannot reasonably determine any criteria by which to make confident decisions regarding hand across the text.
+ 
+Link from Primary Source Chapter:
+**Embedded Transcriptions**
+
+**Surface and Zone?**
+
+Within a primary source, some or all of the written surfaces being transcribed may be composed of physically distinct scraps (e.g. paper glued to paper).
+The encoder may choose to complement a transcription with graphic representations of its source at whatever level is considered effective, or not at all. Equally, the encoder may choose to provide only graphics without any transcription, to provide only a structured (non-embedded) transcription, or to provide any combination of the three.
+
