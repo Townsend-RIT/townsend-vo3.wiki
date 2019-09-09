@@ -1,0 +1,38 @@
+**IED Module 4** --
+**Default Text Structure**
+
+***
+
+**Divisions of the Text** --
+**4.4**
+The text will be regarded as unitary, that is, forming an organic whole. The text acts as a unit without coherent headings or dated entries. There are no chapters or scenes, etc. Divisions of the text are encoded when there are changes in semantic meaning. We will use <div> to note a subdivision. Every <div> will be classified with @type characterizations, using the following customized classification scheme. 
+
+**Principle**
+A high moral principle expressing the values for living a respectable life. Principles may be expressed as meditations or reflections concerning beliefs about what is right or wrong, about the acceptable way one should behave, as in the following example:
+
+<div type=“principle”>True quietness of Heart is got by resisting our passions not by obeying them.</div>
+
+**Ethic**
+An ethic of work. A belief that hard work is virtuous and worthy of reward. Ethic of work may be expressed as a conviction regarding the responsibility to work hard or some counsel concerning the inherent benefit and virtue for one’s character through good work. 
+
+<div type=“ethic”>One good Head is better than a great many Hands.</div>
+
+**Log**
+A recorded entry of tasks, activities, or incidents. A log may be expressed as a compilation or a catalogue, or as a simple description of events.
+
+<div type=”log”>Tin Cases _ Contents Nos</div>
+
+**Advice**
+Guidance offered with regard to future action. Advice may be expressed directly as a recommendation for a clear choice or indirectly to help one make decisions.
+
+<div type=“advice”>Have Day Book very carefully added and analysed every Month.</div>
+
+**Instruction**
+Detailed information regarding how to do or use something. An instruction may be expressed as a direction or specification for a particular technical procedure, operation, or assembly.
+
+<div type=“instruction”>Sewing by best thread boards and perhaps a tape not much.</div>
+
+Within these <divs> the <ab></ab> is used as the general container for all text segments.
+
+
+
